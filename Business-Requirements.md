@@ -16,20 +16,29 @@ The application is a LMS/ILS for **one** library.
 2. Log out
 - Request: `<T extends User> T user`
 - Procedure:
-  - Mark user as logged out
+  - Mark `user` as logged out
 
 ### For **Admin**
 (does everything that a **User** can do)
 1. Create a **Staff** account
-- Request: Admin, Staff.Credentials
-- Response: Staff
+- Request: `Admin admin`, `Staff.Credentials credentials`
+- Response: `Staff staff`
 - Procedure:
-  - Check if Credentials are valid, else throw
-  - Check if a staff with such credentials exists, if yes throw
-  - Instantiate a Staff with such credentials
-  - 
+  - Check if `credentials` is valid, else throw `ValidationException`
+  - Check whether a **Staff** with `credentials` already exists, if yes throw `StaffAlreadyExistsException`
+  - Instantiate a new `staff` with `credentials` and add it to the **Staff** repository
+  - Mark `staff` to be created by `admin.id`
 2. Delete a **Staff** account
+- Request: `Admin admin`, `Staff.ID id`
+- Procedure:
+  - Check if whether a **Staff** `staff` with `id` already exists, if not found throw `StaffNotFOundException`
+  - Remove `staff` from the repository
 3. Modify a **Staff** account
+- Request: `Admin admin`, `Staff.ID id`, `Staff.Credentials credentials`
+- Procedure:
+  - Check if whether a **Staff** `staff` with `id` already exists, if not found throw `StaffNotFOundException`
+  - Assign `credentials` to `staff`
+  - Mark `staff` as last modified by `admin.id`
 4. Have **Read access** of **Staff** accounts
 
 ### For **Staff**
@@ -39,7 +48,7 @@ The application is a LMS/ILS for **one** library.
 3. Modify a **Document**
 4. Have **Read access** of **Documents**
 5. Modify their account
-> Note that a **Staff** are not allowed to delete their account. This should normally done by issuing a request to an **Admin**, which should not be something that a LMS cares about.
+> Note that a **Staff** are not allowed to delete or modify their account. This should normally done by issuing a request to an **Admin**, which should not be something that a LMS cares about.
 
 ### For **Patron**
 (does everything that a **User** can do)
