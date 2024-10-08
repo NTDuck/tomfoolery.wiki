@@ -6,22 +6,28 @@ The application is a LMS/ILS for **one** library.
 
 ### For **User**
 1. Log in
-- Request: Credentials
-- Response: <T extends User> T
+- Request: `User.Credentials credentials`
+- Response: `<T extends User> T user`
 - Procedure:
-  - Check if Credentials are valid, else throw ValidationException
-  - Attempt to find user by Credentials, else throw UserNotFoundException
-  - Check if user is logged in, else throw UserAlreadyLoggedInException
-  - Mark user as logged in
+  - Check if `credentials` is valid, else throw `ValidationException`
+  - Attempt to find `user` by `credentials`, if not found throw `UserNotFoundException`
+  - Check if `user` is not already logged in (somewhere else), else throw `UserAlreadyLoggedInException`
+  - Mark `user` as logged in
 2. Log out
-- Request: <T extends User> T
-- Response: void
+- Request: `<T extends User> T user`
 - Procedure:
   - Mark user as logged out
 
 ### For **Admin**
 (does everything that a **User** can do)
 1. Create a **Staff** account
+- Request: Admin, Staff.Credentials
+- Response: Staff
+- Procedure:
+  - Check if Credentials are valid, else throw
+  - Check if a staff with such credentials exists, if yes throw
+  - Instantiate a Staff with such credentials
+  - 
 2. Delete a **Staff** account
 3. Modify a **Staff** account
 4. Have **Read access** of **Staff** accounts
