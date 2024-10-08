@@ -1,0 +1,46 @@
+### What is it?
+The application is a LMS/ILS for **one** library.
+
+## Use cases
+### For **User**
+1. Log in
+2. Log out
+
+### For **Admin**
+(does everything that a **User** can do)
+1. Create a **Staff** account
+2. Delete a **Staff** account
+3. Modify a **Staff** account
+4. Have **Read access** of **Staff** accounts
+
+### For **Staff**
+1. Add a **Document** to the library
+2. Remove a **Document** from the library
+3. Modify a **Document**
+4. Have **Read access** of **Documents**
+5. Modify their account
+
+### For **Patron**
+1. Borrow a **Document**
+2. Return a borrowed **Document**
+3. View information about themselves
+4. Have **Read access** of **Documents** and borrowed **Documents**
+5. Modify their account
+6. Delete their account
+7. Rate a borrowed **Document**
+
+### For anonymous users/new visitors
+1. Create a **Patron** account
+
+### Implementation details (optional)
+- Integration of API e.g. [Google Books API](https://developers.google.com/books) for simplification/automation of common CRUD operations
+- Multithreading
+- QR code for Documents
+- Suggestion for Documents
+- Review for Documents
+
+### Appendix
+**Read Access** of **T** include all following operations:
+- Get information of **T** by **T.ID**
+- Search for **Ts** by some specific criteria
+- Show all **Ts**
