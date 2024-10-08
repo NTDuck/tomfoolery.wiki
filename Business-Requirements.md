@@ -6,7 +6,18 @@ The application is a LMS/ILS for **one** library.
 
 ### For **User**
 1. Log in
+- Request: Credentials
+- Response: <T extends User> T
+- Procedure:
+  - Check if Credentials are valid, else throw ValidationException
+  - Attempt to find user by Credentials, else throw UserNotFoundException
+  - Check if user is logged in, else throw UserAlreadyLoggedInException
+  - Mark user as logged in
 2. Log out
+- Request: <T extends User> T
+- Response: void
+- Procedure:
+  - Mark user as logged out
 
 ### For **Admin**
 (does everything that a **User** can do)
