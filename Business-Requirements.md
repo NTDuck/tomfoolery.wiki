@@ -2,6 +2,8 @@
 The application is a LMS/ILS for **one** library.
 
 ## Use cases
+> (exposed to the end user)
+
 ### For **User**
 1. Log in
 2. Log out
@@ -14,23 +16,31 @@ The application is a LMS/ILS for **one** library.
 4. Have **Read access** of **Staff** accounts
 
 ### For **Staff**
+(does everything that a **User** can do)
 1. Add a **Document** to the library
 2. Remove a **Document** from the library
 3. Modify a **Document**
 4. Have **Read access** of **Documents**
 5. Modify their account
+> Note that a **Staff** are not allowed to delete their account. This should normally done by issuing a request to an **Admin**, which should not be something that a LMS cares about.
 
 ### For **Patron**
+(does everything that a **User** can do)
 1. Borrow a **Document**
 2. Return a borrowed **Document**
 3. View information about themselves
-4. Have **Read access** of **Documents** and borrowed **Documents**
+4. Have **Read access** of **Documents** and borrowed **Documents** and suggested **Documents**
 5. Modify their account
 6. Delete their account
 7. Rate a borrowed **Document**
 
 ### For anonymous users/new visitors
 1. Create a **Patron** account
+
+## Use cases
+> (known only to the application)
+1. Generate QR code for a **Document**
+2. Generate **Document** suggestion for a **Patron**
 
 ### Implementation details (optional)
 - Integration of API e.g. [Google Books API](https://developers.google.com/books) for simplification/automation of common CRUD operations
