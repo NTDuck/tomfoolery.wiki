@@ -3,7 +3,7 @@
 
 #### Of **Nguyễn Anh Duy**
 > `configurations`
-- Implement views *accordingly* in `configurations/monolith/gui/views` i.e. is responsible for *all* `JavaFX` integrations
+- Define views *accordingly* in `configurations/monolith/gui/views` i.e. is responsible for *all* `JavaFX` integrations
 
 > todos
 
