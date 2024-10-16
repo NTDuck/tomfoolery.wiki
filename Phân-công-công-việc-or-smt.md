@@ -1,5 +1,9 @@
 #### Les métiers du Nguyễn Anh Duy
-View
+1. Manage JavaFX integrations
+
+#### Les métiers du Nguyễn Tư Đức
+1. Architectural decisions
+2. Use cases
 
 #### Les métiers du Nguyễn Trung Hiếu
 Implement infrastructures
