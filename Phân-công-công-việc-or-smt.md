@@ -7,7 +7,7 @@
 
 #### Les métiers du Nguyễn Tư Đức
 > Work with the `core` layer
-1. Is responsible for architectural decisions
+1. Is responsible for architectural decisions within the `core` layer
 2. Also implement use cases and domain
 
 #### Les métiers du Nguyễn Trung Hiếu
