@@ -1,5 +1,5 @@
 #### Of everyone
-1. Decide on detailed, per-use-case business logic
+- Decide on detailed, per-use-case business logic
 
 #### Of `Nguyễn Anh Duy`
 > `configurations`
