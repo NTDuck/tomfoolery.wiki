@@ -1,7 +1,7 @@
-#### Le jobs du Duy
+#### Les métiers du Nguyễn Anh Duy
 View
 
-#### Le jobs du Hiếu
+#### Les métiers du Nguyễn Trung Hiếu
 Implement infrastructures
 1. Implement `DocumentRepository` and all `UserRepository` using cloud databases
 2. Implement `AuthenticationTokenRepository` using local filesystem
