@@ -15,6 +15,9 @@
 + Explore section: responsible for searching, browsing documents by categories,...
 + Navigation bar (panel): The search bar should behave similarly to explore, the profile icon button has the options to log out, change password.
 > todos
+- Reorganize file structures: 
++ Relocate fxml files to `gui`
++ Seperate views, controllers and presenters for each usecase
 
 #### Of **Nguyễn Tư Đức**
 > `core/domain` and `core/usecases`
@@ -30,3 +33,8 @@
 > todos
 - Implement `DocumentRepository` and `UserRepository<?>` as cloud databases
 - Implement `AuthenticationTokenRepository` using local filesystem
+
+> some insights to look at
+- MySQL Server
+- JDBC: used to connect java to mysql server
+- Some ways to cloud host, e.g port forwarding, free cloud services,... 
