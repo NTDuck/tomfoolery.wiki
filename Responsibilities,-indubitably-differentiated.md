@@ -4,7 +4,16 @@
 #### Of **Nguyễn Anh Duy**
 > `configurations`
 - Define views *accordingly* in `configurations/monolith/gui/views` i.e. is responsible for *all* `JavaFX` integrations
-
+> `fxml`
+- Create graphical UI for different use cases of different user types:
++ Admin
++ Staff
++ Patron
+> `future plans`
+- Plan on things shown in the app:
++ A dashboard: used for displaying basic informations, recently borrowed documents, upcoming borrow due dates,...
++ Explore section: responsible for searching, browsing documents by categories,...
++ Navigation bar (panel): The search bar should behave similarly to explore, the profile icon button has the options to log out, change password.
 > todos
 
 #### Of **Nguyễn Tư Đức**
