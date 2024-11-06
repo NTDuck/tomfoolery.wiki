@@ -8,6 +8,11 @@
 
 ### Control flow
 
+### ???
+- Borrows ideas from **Clean Architecture**, which involves multiple well-known others like DDD, Repository Pattern, Hexagonal/Onion/Layered Architecture, etc.
+- Asynchronous programming
+- Reflection
+
 ### Tech stack
 
 ### Limitations
