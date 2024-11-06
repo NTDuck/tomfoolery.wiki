@@ -10,6 +10,7 @@
 
 ### ???
 - Borrows ideas from **Clean Architecture**, which involves multiple well-known others like DDD, Repository Pattern, Hexagonal/Onion/Layered Architecture, etc.
+- DI
 - Asynchronous programming
 - Reflection
 
