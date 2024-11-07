@@ -1,4 +1,14 @@
 ### Overview
+#### Of [controllers and presenters](https://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
+- A **controller** converts a **RequestObject** into a **RequestModel**. A **presenter** converts a **ResponseModel** into a **ViewModel**.
+- **RequestObjects** and **ViewModels** are DTOs and are defined by **controllers** and **presenters**, respectively. **RequestModels** and **ResponseModels** are defined by **use case interactors**.
+- The control flow of most user interactions can be described as follows:
+1. The user interacts with the **View**.
+2. The **View** collects it into a **RequestObject** which is passed to the **Controller**.
+3. The **Controller** converts the **RequestObject** into a **RequestModel** which is passed to the **Use Case interactor**.
+4. The **Use Case interactor** processes the **RequestModel** and, if no exceptions were thrown, returns a **ResponseModel** which is passed to the **Presenter**.
+5. The **Presenter** converts the **ResponseModel** into a **ViewModel** which is passed back to the **View**.
+6. The user sees the result of their interaction in the **View**.
 
 ### Design patterns and Principles
 #### 1. GUI version
