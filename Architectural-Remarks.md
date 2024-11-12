@@ -24,6 +24,8 @@
 - Asynchronous programming
 - Reflection
 
+- Trie, Directed Acyclic Subsequence Graph, etc.
+
 ### Tech stack
 
 ### Limitations
