@@ -1,6 +1,6 @@
 ### Overview
 #### Of [controllers and presenters](https://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
-- The control flow of most user interactions can be described as follows:
+The control flow of most user interactions can be described as follows:
 1. The user interacts with the **View**.
 2. The **View** collects it into a **RequestObject** which is passed to the **Controller**.
 3. The **Controller** converts the **RequestObject** into a **RequestModel** which is passed to the **Use Case interactor**.
