@@ -9,8 +9,10 @@
 6. The **View** might pass the **ViewModel** to a **Presenter** conversion-heavy operations.
 6. The user sees the result of their interaction in the **View**.
 > Note that **RequestObjects**, **RequestModels**, **ResponseModels**, and **ViewModels** are DTOS and should not contain any logic.
+
 > **RequestModels** and **ResponseModels** are defined by the respective **Use Case interactors**. **RequestObjects** and **ViewModels** are defined by the respective **Controllers*.
-> An **Use Case interactor** might require no **RequestModels** and might return no **ResponseModels**.
+
+> An **Use Case interactor** might require no **RequestModels** and might return no **ResponseModels**. **Controllers** behave likewise.
 
 ### Design patterns and Principles
 #### 1. GUI version
