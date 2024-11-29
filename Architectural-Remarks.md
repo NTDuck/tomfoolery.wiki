@@ -1,6 +1,5 @@
 ### Overview
-#### Of [controllers and presenters](https://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/)
-The control flow of most user interactions can be described as follows:
+#### Control flow
 1. The user interacts with the **View**.
 2. The **View** collects it into a **RequestObject** which is passed to the **Controller**.
 3. The **Controller** converts the **RequestObject** into a **RequestModel** which is passed to the **Use Case interactor**.
@@ -20,8 +19,6 @@ The control flow of most user interactions can be described as follows:
 - This version follows the MVC pattern, but not strictly. In some occasions a presenter is added for easier implementation or simpler code.
 - This version is an implementation of `Clean Architecture`
 
-### Control flow
-
 ### ???
 - Borrows ideas from **Clean Architecture**, which involves multiple well-known others like DDD, Repository Pattern, Hexagonal/Onion/Layered Architecture, etc.
 - DI
@@ -33,6 +30,10 @@ The control flow of most user interactions can be described as follows:
 ### Tech stack
 
 ### Limitations
+
+### Sacrifices
+- Decoupling of [controllers and presenters](https://www.plainionist.net/Implementing-Clean-Architecture-Controller-Presenter/) for better encapsulation
+- SoC of `SynchronizedGenerators` for less intensive, asynchronous near real-time synchronization over batch synchronization
 
 ### Future considerations
 
