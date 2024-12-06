@@ -21,10 +21,10 @@
 
 ### ???
 - Borrows ideas from **Clean Architecture**, which involves multiple well-known others like DDD, Repository Pattern, Hexagonal/Onion/Layered Architecture, etc.
-- DI
-- Asynchronous programming
+- Manual Dependency Injection with the Repository Pattern
+- Asynchronous Programming (with `CompletableFuture<T>`) & Multithreading (with `ExecutorService`)
+- `ApplicationContexts` simulate the Facade Pattern
 - Reflection
-
 - Trie, Directed Acyclic Subsequence Graph, etc.
 
 ### Tech stack
