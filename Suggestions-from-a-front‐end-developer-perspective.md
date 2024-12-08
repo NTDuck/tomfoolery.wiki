@@ -4,8 +4,6 @@
 - GetNumberOfPatrons: returns the number of patron accounts.
 
 # Bugfix:
-- Search by title is a lil freaky.
-- Initial documents don't have proper cover images (not showing in /tmp).
 - The function that calculates the number of pages (MaxPageIndex) may be bugged.
 
 # New Features:
