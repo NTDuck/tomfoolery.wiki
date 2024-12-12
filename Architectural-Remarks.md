@@ -22,6 +22,7 @@
 ### ???
 - Borrows ideas from **Clean Architecture**, which involves multiple well-known others like DDD, Repository Pattern, Hexagonal/Onion/Layered Architecture, etc.
 - Manual Dependency Injection with the Repository Pattern
+- The Builder Pattern aids DTOs construction
 - Asynchronous Programming (with `CompletableFuture<T>`) & Multithreading (with `ExecutorService`)
 - `ApplicationContexts` simulate the Facade Pattern
 - Reflection
